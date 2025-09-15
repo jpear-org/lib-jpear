@@ -1,0 +1,40 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	
+	<groupId>org.jpear.lib</groupId>
+	<artifactId>lib-jpear</artifactId>
+	<version>0.00.001-SNAPSHOT</version>
+	
+	<parent>
+		<groupId>cz.jahe.base</groupId>
+		<artifactId>base-jahe</artifactId>
+		<version>0.03.000-SNAPSHOT</version>
+	</parent>
+	
+	<properties>
+		
+		<lib-jahe.version>0.00.001-SNAPSHOT</lib-jahe.version>
+		
+	</properties>
+	
+	<dependencies>
+		
+		<dependency>
+			<groupId>cz.jahe.lib</groupId>
+			<artifactId>lib-jahe</artifactId>
+			<version>${lib-jahe.version}</version>
+		</dependency>
+		
+		<dependency>
+			<groupId>org.eclipse.jetty</groupId>
+			<artifactId>jetty-server</artifactId>
+		</dependency>
+		
+		<dependency>
+			<groupId>org.jsoup</groupId>
+			<artifactId>jsoup</artifactId>
+		</dependency>
+		
+	</dependencies>
+	
+</project>
